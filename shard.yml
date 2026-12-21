@@ -1,0 +1,10 @@
+name: ara3332
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Triangles Visual Builder — builds triangles visually: perimeter, area, copies and diagonal at any scale (ARA 3332, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3332:
+    main: src/main.cr
