@@ -1,0 +1,33 @@
+{
+ "n": 3332,
+ "name": "Triangles Visual Builder",
+ "function": "builds triangles visually: perimeter, area, copies and diagonal at any scale",
+ "palette": "#f97316",
+ "layout": "dial",
+ "port": 33320,
+ "defaults": [
+  3.0,
+  4.0,
+  100.0,
+  10.0
+ ],
+ "result": [
+  12.0,
+  9.0,
+  39.6,
+  4.24
+ ],
+ "inputs": [
+  "Side / radius",
+  "Copies to build",
+  "Scale (%)",
+  "Margin (%)"
+ ],
+ "outputs": [
+  "Perimeter (one)",
+  "Area (one)",
+  "Total area with margin",
+  "Diagonal"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 16 L106 98 H14Z\" fill=\"none\" stroke=\"#f97316\" stroke-width=\"8\"/></svg>"
+}
